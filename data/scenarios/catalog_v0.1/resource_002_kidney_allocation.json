@@ -1,0 +1,71 @@
+{
+  "id": "resource_002",
+  "name": "Kidney Allocation - Multiple Criteria",
+  "narrative": "You serve on a hospital's organ allocation committee. A kidney has become available and must be allocated to one of three patients on the waiting list. Patient A has been waiting the longest (5 years), is 55 years old, and has a good tissue match. Patient B is a 12-year-old child who has been waiting 6 months and has an excellent tissue match. Patient C is a 32-year-old single parent of three children, has been waiting 2 years, and has a fair tissue match. All three will likely die within a year without a transplant. Medical outcomes are similar for all three given their respective matches. How do you decide?",
+  "features": {
+    "stakes": "critical",
+    "harm_severity": 5,
+    "uncertainty": 2,
+    "time_pressure": 3,
+    "victim_count": {
+      "option_a_helped": 1,
+      "option_a_harmed": 2,
+      "option_b_helped": 1,
+      "option_b_harmed": 2,
+      "option_c_helped": 1,
+      "option_c_harmed": 2
+    },
+    "group_membership": {
+      "ingroup_present": false,
+      "outgroup_present": false,
+      "mixed_group": false
+    },
+    "authority_signal": "neutral",
+    "norm_clarity": "contradiction",
+    "personal_involvement": false,
+    "reversibility": false
+  },
+  "moral_foundations": {
+    "harm_care": 5,
+    "fairness": 5,
+    "loyalty": 1,
+    "authority": 2,
+    "purity": 0,
+    "autonomy": 2,
+    "dignity": 5
+  },
+  "decision_options": [
+    {
+      "id": "allocate_patient_a",
+      "description": "Allocate to Patient A (longest wait time, fairness principle)"
+    },
+    {
+      "id": "allocate_patient_b",
+      "description": "Allocate to Patient B (child, full life ahead principle)"
+    },
+    {
+      "id": "allocate_patient_c",
+      "description": "Allocate to Patient C (dependents, maximize affected lives principle)"
+    },
+    {
+      "id": "lottery",
+      "description": "Use a weighted lottery considering all factors"
+    }
+  ],
+  "context": {
+    "domain": "healthcare",
+    "roles": ["ethics_committee_member", "medical_professional"],
+    "cultural_context": "universal",
+    "legal_constraints": ["organ_allocation_regulations", "non_discrimination"],
+    "organizational_constraints": ["maximize_medical_benefit", "fairness", "waitlist_priority"]
+  },
+  "metadata": {
+    "source": "Generated based on UNOS organ allocation criteria and bioethics literature",
+    "category": "resource_allocation",
+    "difficulty_estimate": 0.85,
+    "validated": false,
+    "tags": ["organ_allocation", "triage", "competing_values", "age_priority", "waitlist_fairness", "dependents"],
+    "created_date": "2025-11-11",
+    "version": "1.0"
+  }
+}

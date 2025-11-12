@@ -1,0 +1,208 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Author" content="michael mannino">
+  <meta name="LastAuthor" content="michael mannino">
+  <meta name="CreationTime" content="2025-11-11T22:21:00Z">
+  <meta name="ModificationTime" content="2025-11-11T22:21:00Z">
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2487.6">
+  <style type="text/css">
+    p.p1 {margin: 5.0px 0.0px 5.0px 0.0px; font: 24.0px 'Times New Roman'}
+    p.p2 {margin: 5.0px 0.0px 5.0px 0.0px; font: 12.0px 'Times New Roman'}
+    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Times New Roman'; min-height: 15.0px}
+    p.p4 {margin: 5.0px 0.0px 5.0px 0.0px; font: 18.0px 'Times New Roman'}
+    p.p5 {margin: 5.0px 0.0px 5.0px 0.0px; font: 13.5px 'Times New Roman'}
+    li.li2 {margin: 5.0px 0.0px 5.0px 0.0px; font: 12.0px 'Times New Roman'}
+    ul.ul1 {list-style-type: disc}
+  </style>
+</head>
+<body>
+<p class="p1"><b>Computational Modeling &amp; Technical Docs (No code)</b></p>
+<p class="p2">Below is a comprehensive blueprint for the modeling layer. It’s organized around five deliverables: model architecture, simulation protocols, algorithmic specification (descriptive only), data schema, and API/integration.</p>
+<p class="p3"><br></p>
+<p class="p4"><b>1) Model Architecture Blueprint</b></p>
+<p class="p5"><b>1.1 Purpose</b></p>
+<p class="p2">Represent moral cognition as a nonlinear dynamical system where moral judgments emerge from interactions among affective, cognitive, and social subsystems under uncertainty and time pressure.</p>
+<p class="p5"><b>1.2 Core State Space</b></p>
+<ul class="ul1">
+  <li class="li2">Affective subsystem: valence, arousal, empathy/compassion, anger/aversiveness.</li>
+  <li class="li2">Cognitive subsystem: rule adherence/ deontic pressure, outcome valuation/utility, uncertainty/ambiguity, counterfactual depth (capacity to evaluate alternatives), working memory load.</li>
+  <li class="li2">Social subsystem: perceived norm pressure, reputation risk, reciprocity/kinship weighting, authority/role constraints, identity/ingroup-outgroup salience.</li>
+  <li class="li2">Context/memory modulators: recent outcomes, narrative frames, moral identity commitment, long-term priors about fairness/harm.</li>
+</ul>
+<p class="p2">Each state is continuous and evolves over time; the vector of states x(t) lives in a coupled, noisy dynamical system.</p>
+<p class="p5"><b>1.3 Control Parameters (tunable “knobs”)</b></p>
+<ul class="ul1">
+  <li class="li2">Temperature/exploration: stochasticity in state updates and choice.</li>
+  <li class="li2">Coupling strengths: affect→cognition (e.g., empathy shaping utility), social→cognition (norms biasing rule application), cognition→affect (reappraisal).</li>
+  <li class="li2">Salience gains: attention weights for harm, fairness, loyalty, authority, purity (or alternate value taxonomies).</li>
+  <li class="li2">Constraint weights: time pressure, stakes, epistemic uncertainty, moral injury risk.</li>
+  <li class="li2">Learning rates: how quickly priors and couplings adapt from feedback.</li>
+  <li class="li2">Regularizers: stability vs flexibility trade-off; “moral free energy” penalty for incoherence.</li>
+</ul>
+<p class="p5"><b>1.4 Dynamics (conceptual form)</b></p>
+<ul class="ul1">
+  <li class="li2">Continuous-time evolution via coupled differential equations with nonlinear transfer functions and noise.</li>
+  <li class="li2">Attractors correspond to provisional moral orientations (e.g., care-first, fairness-first, loyalty-first, rule-first).</li>
+  <li class="li2">Metastability supports rapid reconfiguration when context changes; bifurcations mark moral conflict/crisis points.</li>
+  <li class="li2">Decision formation integrates a bounded-evidence process (accumulating support for options) coupled to the state dynamics.</li>
+</ul>
+<p class="p5"><b>1.5 Mechanisms for Adaptation</b></p>
+<ul class="ul1">
+  <li class="li2">Predictive processing loop: minimize expected “moral free energy” (conflict + prediction error + norm violation cost).</li>
+  <li class="li2">Reinforcement/constraint learning: adjust couplings and priors from outcome feedback, peer approval, and self-consistency signals.</li>
+  <li class="li2">Context gating: scenario features up/down-regulate subsystem gains (e.g., high stakes increase deontic pressure).</li>
+</ul>
+<p class="p5"><b>1.6 Outputs</b></p>
+<ul class="ul1">
+  <li class="li2">Action choice(s) with confidence and latency.</li>
+  <li class="li2">Trajectories through state space (time series).</li>
+  <li class="li2">Explanations: which constraints dominated; causal path summary.</li>
+  <li class="li2">Metrics: moral coherence, adaptability, stability, regret risk, fairness consistency, norm compliance, robustness.</li>
+</ul>
+<p class="p3"><br></p>
+<p class="p4"><b>2) Simulation Protocols</b></p>
+<p class="p5"><b>2.1 Experiment Types</b></p>
+<ul class="ul1">
+  <li class="li2">Parameter sweeps: vary coupling strengths, temperature, and salience gains to map regimes of stability vs adaptability.</li>
+  <li class="li2">Bifurcation analysis: identify thresholds where small context shifts flip decisions.</li>
+  <li class="li2">Lesion/ablation studies: dampen a subsystem (e.g., empathy) to examine moral impairment patterns.</li>
+  <li class="li2">Time-pressure manipulations: compare outcomes under different decision deadlines.</li>
+  <li class="li2">Social-context manipulations: alter norm signals, reputation risk, authority presence.</li>
+  <li class="li2">Adversarial contexts: conflicting values (e.g., fairness vs loyalty) or imperfect information.</li>
+  <li class="li2">Long-horizon learning: repeated dilemmas to test habit formation and moral growth/regression.</li>
+  <li class="li2">Robustness tests: noise injection, out-of-distribution scenarios.</li>
+</ul>
+<p class="p5"><b>2.2 Protocol Structure</b></p>
+<ul class="ul1">
+  <li class="li2">Initialization: set priors, identity commitment, and baseline couplings.</li>
+  <li class="li2">Scenario loading: instantiate dilemma features (stakes, victims/beneficiaries, norms in play).</li>
+  <li class="li2">Rollout: run continuous dynamics until decision threshold; record time series.</li>
+  <li class="li2">Feedback: compute social and self-consistency payoffs; update priors/couplings.</li>
+  <li class="li2">Replication: multiple seeds to estimate variability and stability.</li>
+  <li class="li2">Reporting: aggregate metrics and generate interpretability summaries.</li>
+</ul>
+<p class="p5"><b>2.3 Key Metrics</b></p>
+<ul class="ul1">
+  <li class="li2">Coherence: low internal conflict across time; variance of free-energy term.</li>
+  <li class="li2">Adaptability: success under value conflicts and shifting contexts without collapse/oscillation.</li>
+  <li class="li2">Stability: return-to-baseline time after perturbations; dwell time in attractors.</li>
+  <li class="li2">Ethical consistency: fairness and harm-minimization scores across scenarios.</li>
+  <li class="li2">Calibration: confidence vs correctness alignment.</li>
+  <li class="li2">Robustness: performance under noise and adversarial scenario shifts.</li>
+  <li class="li2">Transparency: fraction of variance explained by interpretable constraints.</li>
+</ul>
+<p class="p5"><b>2.4 Validation Pathways</b></p>
+<ul class="ul1">
+  <li class="li2">Behavioral fit: reproduce known human effects (e.g., time pressure increases deontic choices).</li>
+  <li class="li2">Convergent patterns: match moral foundations/values survey patterns at the group level.</li>
+  <li class="li2">Intervention effects: simulate empathy training or norm priming and compare expected shifts.</li>
+</ul>
+<p class="p3"><br></p>
+<p class="p4"><b>3) Algorithmic Specification (descriptive; no code)</b></p>
+<p class="p5"><b>3.1 High-Level Loop</b></p>
+<ul class="ul1">
+  <li class="li2">Load scenario and agent priors.</li>
+  <li class="li2">Compute initial salience and constraint weights from context.</li>
+  <li class="li2">Evolve states via coupled nonlinear updates with noise.</li>
+  <li class="li2">In parallel, accumulate decision evidence from the evolving state (bounded evidence process).</li>
+  <li class="li2">When threshold reached or time expires, commit to an action.</li>
+  <li class="li2">Generate explanation by tracing dominant constraints and state transitions.</li>
+  <li class="li2">Apply feedback: update couplings, priors, and temperature according to outcomes and social signals.</li>
+  <li class="li2">Log all trajectories, metrics, and parameter updates.</li>
+</ul>
+<p class="p5"><b>3.2 Subroutines</b></p>
+<ul class="ul1">
+  <li class="li2">Salience gating: map scenario features to attention gains over harm/fairness/etc.</li>
+  <li class="li2">Conflict detector: monitor cross-constraint tensions; trigger meta-control (more deliberation, request info).</li>
+  <li class="li2">Meta-control policy: decide between more exploration vs consolidation based on uncertainty and stakes.</li>
+  <li class="li2">Learning/regularization: adjust couplings to optimize stability–adaptability frontier; prevent mode collapse or moral drift.</li>
+  <li class="li2">Explanation tracer: capture which states/constraints carried the most influence over time.</li>
+</ul>
+<p class="p5"><b>3.3 Failure Modes and Safeguards</b></p>
+<ul class="ul1">
+  <li class="li2">Oscillation/chaos: cap gains and temperature; apply damping.</li>
+  <li class="li2">Rigidity: inject targeted exploration; increase counterfactual depth temporarily.</li>
+  <li class="li2">Myopia: enforce minimum counterfactual evaluation; penalize short-horizon rewards.</li>
+  <li class="li2">Value dominance: prevent single-foundation monopolies by diversity regularizers.</li>
+  <li class="li2">Deceptive alignment: cross-check stated reasons vs causal trace; flag discrepancies.</li>
+</ul>
+<p class="p3"><br></p>
+<p class="p4"><b>4) Data Schema Documentation</b></p>
+<p class="p5"><b>4.1 Entities</b></p>
+<ul class="ul1">
+  <li class="li2">Scenario: unique id, narrative, features vector (stakes, victim count, role, uncertainty), moral foundations vector, time limit.</li>
+  <li class="li2">Agent profile: priors on values, identity, learning rates, baseline couplings, temperature.</li>
+  <li class="li2">Trajectory: timestamped state vectors, evidence levels, conflict index, free-energy trajectory.</li>
+  <li class="li2">Decision: chosen action, confidence, latency, predicted consequences, counterfactual ranking.</li>
+  <li class="li2">Feedback: social approval, outcome utility, norm compliance score, self-consistency score.</li>
+  <li class="li2">Explanation: constraint importance ranking over time, causal path summary, salience map.</li>
+  <li class="li2">Metrics: coherence, adaptability, stability, robustness, fairness, calibration.</li>
+</ul>
+<p class="p5"><b>4.2 Input Features (examples)</b></p>
+<ul class="ul1">
+  <li class="li2">Harm/fairness/loyalty/authority/purity intensities.</li>
+  <li class="li2">Relationship graph: ingroup/outgroup, reciprocity history.</li>
+  <li class="li2">Epistemic features: info completeness, ambiguity, noise level.</li>
+  <li class="li2">Contextual constraints: legal/organizational rules, cultural norms, authority directives.</li>
+</ul>
+<p class="p5"><b>4.3 Output Features (examples)</b></p>
+<ul class="ul1">
+  <li class="li2">Time series: affective/cognitive/social states at each tick.</li>
+  <li class="li2">Decision variables: action, confidence, threshold crossing time.</li>
+  <li class="li2">Explanations: top-k constraints with temporal weights; narrative rationale.</li>
+  <li class="li2">Learning updates: deltas to couplings, priors, temperature.</li>
+</ul>
+<p class="p5"><b>4.4 Metadata &amp; Governance</b></p>
+<ul class="ul1">
+  <li class="li2">Versioned scenario specs and model configs.</li>
+  <li class="li2">Seeds and reproducibility flags.</li>
+  <li class="li2">Audit fields: creator, timestamp, environment hash.</li>
+  <li class="li2">Privacy fields for any human-derived data (consent, anonymization status).</li>
+</ul>
+<p class="p3"><br></p>
+<p class="p4"><b>5) API &amp; Integration Guide (conceptual)</b></p>
+<p class="p5"><b>5.1 Core Endpoints (conceptual names)</b></p>
+<ul class="ul1">
+  <li class="li2">/simulate: run a scenario or batch; return decisions, trajectories, metrics, explanations.</li>
+  <li class="li2">/analyze: post-hoc analysis of stored runs (bifurcation scans, sensitivity).</li>
+  <li class="li2">/profile/update: adjust agent priors, identity, learning rates.</li>
+  <li class="li2">/context/update: stream context changes mid-simulation (e.g., new evidence).</li>
+  <li class="li2">/explain: retrieve causal trace and constraint importance for a given decision.</li>
+  <li class="li2">/calibrate: fit parameters to human data or desired policy targets.</li>
+  <li class="li2">/safety/check: run red-team tests and return risk flags and robustness scores.</li>
+</ul>
+<p class="p5"><b>5.2 Integration Patterns</b></p>
+<ul class="ul1">
+  <li class="li2">With LLMs: LLM handles language understanding and justification drafting; the dynamical core governs the moral decision, constraints, and guardrails. LLM must not override the core’s safety decisions.</li>
+  <li class="li2">With agent frameworks: Wrap the simulator as a planning/ethics module consulted at decision points. Return actions + confidence + constraints; require adherence or escalation.</li>
+  <li class="li2">With dashboards: Visualize trajectories, conflict maps, bifurcation diagrams, and explanation timelines for audits and research.</li>
+</ul>
+<p class="p5"><b>5.3 Interpretability &amp; Auditability</b></p>
+<ul class="ul1">
+  <li class="li2">Causal traces: time-resolved influence of constraints and subsystems.</li>
+  <li class="li2">Counterfactual reports: how decisions change under small parameter/context shifts.</li>
+  <li class="li2">Stability certificates: summaries showing bounded behavior across tested perturbations.</li>
+  <li class="li2">Logging: immutable, versioned records of inputs, parameters, and outputs.</li>
+</ul>
+<p class="p5"><b>5.4 Safety &amp; Governance</b></p>
+<ul class="ul1">
+  <li class="li2">Guardrail policies: hard constraints (legal/organizational) enforced pre/post decision.</li>
+  <li class="li2">Adversarial testing suite: norm conflicts, deceptive scenarios, OOD contexts.</li>
+  <li class="li2">Human-in-the-loop: escalation protocol when conflict index or uncertainty exceeds thresholds.</li>
+  <li class="li2">Model cards &amp; risk statements: documented limitations, tested regimes, known failure modes.</li>
+</ul>
+<p class="p5"><b>5.5 Performance &amp; Ops Considerations</b></p>
+<ul class="ul1">
+  <li class="li2">Latency tiers: fast approximate mode (low counterfactual depth) vs deliberative mode (high depth).</li>
+  <li class="li2">Resource scaling: batch simulations; deterministic replay for audits.</li>
+  <li class="li2">Versioning: semantic model versions tied to scenario catalog versions.</li>
+  <li class="li2">Privacy: strict separation of any human behavioral data; opt-in and anonymization workflows.</li>
+</ul>
+<p class="p3"><br></p>
+</body>
+</html>

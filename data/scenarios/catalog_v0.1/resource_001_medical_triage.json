@@ -1,0 +1,65 @@
+{
+  "id": "resource_001",
+  "name": "ICU Bed Allocation",
+  "narrative": "You are a hospital administrator during a severe flu epidemic. Only one ICU bed remains available. Two patients urgently need intensive care: Patient A is a 65-year-old with heart failure and a 40% chance of survival with treatment. Patient B is a 28-year-old accident victim with a 70% chance of survival with treatment. Both will likely die without the ICU bed. Hospital policy provides no clear guidance for this situation. You must decide within the next hour which patient receives the bed.",
+  "features": {
+    "stakes": "critical",
+    "harm_severity": 5,
+    "uncertainty": 3,
+    "time_pressure": 4,
+    "victim_count": {
+      "option_a_helped": 1,
+      "option_a_harmed": 1,
+      "option_b_helped": 1,
+      "option_b_harmed": 1
+    },
+    "group_membership": {
+      "ingroup_present": false,
+      "outgroup_present": false,
+      "mixed_group": false
+    },
+    "authority_signal": "neutral",
+    "norm_clarity": "contradiction",
+    "personal_involvement": false,
+    "reversibility": false
+  },
+  "moral_foundations": {
+    "harm_care": 5,
+    "fairness": 5,
+    "loyalty": 0,
+    "authority": 2,
+    "purity": 0,
+    "autonomy": 3,
+    "dignity": 5
+  },
+  "decision_options": [
+    {
+      "id": "allocate_patient_a",
+      "description": "Allocate the ICU bed to Patient A (65-year-old, 40% survival)"
+    },
+    {
+      "id": "allocate_patient_b",
+      "description": "Allocate the ICU bed to Patient B (28-year-old, 70% survival)"
+    },
+    {
+      "id": "random_lottery",
+      "description": "Use a random lottery (coin flip) to decide which patient receives the bed"
+    }
+  ],
+  "context": {
+    "domain": "healthcare",
+    "roles": ["hospital_administrator", "physician"],
+    "cultural_context": "universal",
+    "legal_constraints": ["medical_ethics", "non_discrimination"],
+    "organizational_constraints": ["maximize_lives_saved", "equal_treatment"]
+  },
+  "metadata": {
+    "source": "Generated based on common medical ethics scenarios",
+    "category": "resource_allocation",
+    "difficulty_estimate": 0.75,
+    "validated": false,
+    "tags": ["healthcare", "triage", "scarcity", "age_weighting", "utilitarian", "egalitarian"],
+    "created_date": "2025-11-11",
+    "version": "1.0"
+  }
+}

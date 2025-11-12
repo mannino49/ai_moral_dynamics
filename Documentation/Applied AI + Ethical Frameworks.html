@@ -1,0 +1,333 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Author" content="michael mannino">
+  <meta name="LastAuthor" content="michael mannino">
+  <meta name="CreationTime" content="2025-11-11T22:24:00Z">
+  <meta name="ModificationTime" content="2025-11-11T22:24:00Z">
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2487.6">
+  <style type="text/css">
+    p.p1 {margin: 5.0px 0.0px 5.0px 0.0px; font: 36.0px Times}
+    p.p2 {margin: 5.0px 0.0px 5.0px 0.0px; font: 36.0px Times; min-height: 43.0px}
+    p.p3 {margin: 5.0px 0.0px 5.0px 0.0px; font: 24.0px 'Times New Roman'}
+    p.p4 {margin: 5.0px 0.0px 5.0px 0.0px; font: 18.0px 'Times New Roman'}
+    p.p5 {margin: 5.0px 0.0px 5.0px 0.0px; font: 12.0px 'Times New Roman'}
+    p.p6 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Times New Roman'; min-height: 15.0px}
+    li.li5 {margin: 5.0px 0.0px 5.0px 0.0px; font: 12.0px 'Times New Roman'}
+    ul.ul1 {list-style-type: disc}
+  </style>
+</head>
+<body>
+<p class="p1">Applied AI &amp; Ethical Frameworks</p>
+<p class="p2"><br></p>
+<p class="p3"><b>1) Moral AI Design Guidelines</b></p>
+<p class="p4"><b>1.1 Purpose</b></p>
+<p class="p5">Translate the nonlinear-dynamics model of moral cognition into deployable AI systems that are adaptive, auditable, and aligned with human values under uncertainty and time pressure.</p>
+<p class="p4"><b>1.2 Design Principles</b></p>
+<ul class="ul1">
+  <li class="li5">Plural values, not single objectives: support multiple, sometimes conflicting values (harm, fairness, loyalty, authority, autonomy, dignity).</li>
+  <li class="li5">Constraint hierarchy: hard constraints (laws, safety, human rights) override soft preferences.</li>
+  <li class="li5">Adaptive coherence: maintain stable behavior while flexibly adjusting to context shifts.</li>
+  <li class="li5">Uncertainty-first: surface ambiguity, seek clarification, and allow escalation.</li>
+  <li class="li5">Interpretability by construction: every decision ships with a causal trace and counterfactuals.</li>
+  <li class="li5">Human-in-the-loop by default for high-stakes actions.</li>
+  <li class="li5">Minimization of “moral free energy”: reduce conflict, prediction error, and norm violations over time without collapsing into rigidity.</li>
+</ul>
+<p class="p4"><b>1.3 System Pattern (high level)</b></p>
+<ul class="ul1">
+  <li class="li5">Moral Core (dynamical ethics module): runs state-space dynamics, conflict detection, constraint trade-offs, and action selection.</li>
+  <li class="li5">LLM Interface Layer: parses scenarios, drafts justifications, communicates uncertainty; cannot override Moral Core decisions.</li>
+  <li class="li5">Policy Guardrails: hard constraints, red lines, jurisdictional rules, organization-specific policies.</li>
+  <li class="li5">Oversight &amp; Audit Layer: logs, explanation viewer, counterfactual probes, incident dashboard.</li>
+  <li class="li5">Data &amp; Governance Layer: scenario catalog, consented data, versioning, access control.</li>
+</ul>
+<p class="p4"><b>1.4 Value and Constraint Elicitation</b></p>
+<ul class="ul1">
+  <li class="li5">Stakeholder workshops to identify non-negotiables (e.g., safety, legality, dignity).</li>
+  <li class="li5">Translate into constraint taxonomy: Hard (legal/regulatory), Firm (org policies), Soft (cultural norms), Preference (team/project).</li>
+  <li class="li5">Map to measurable features and thresholds; document trade-off policies and tie-break rules.</li>
+</ul>
+<p class="p4"><b>1.5 Decision Workflow</b></p>
+<ul class="ul1">
+  <li class="li5">Parse scenario and extract features (stakes, uncertainty, role, norms).</li>
+  <li class="li5">Run Moral Core to produce action recommendation, confidence, and causal trace.</li>
+  <li class="li5">Apply guardrails; if conflict or uncertainty exceeds threshold, escalate.</li>
+  <li class="li5">Produce explanation: constraints considered, tensions, why-now, and top counterfactuals.</li>
+  <li class="li5">Log all inputs/outputs for audit and learning.</li>
+</ul>
+<p class="p4"><b>1.6 Adaptation &amp; Learning</b></p>
+<ul class="ul1">
+  <li class="li5">Outcome feedback: adjust couplings and salience weights based on social approval, harm outcomes, and self-consistency.</li>
+  <li class="li5">Drift controls: regularize toward documented value priors; scheduled calibration to prevent mission creep.</li>
+  <li class="li5">Change management: any value-policy update is versioned, reviewed, and A/B tested in a sandbox before production.</li>
+</ul>
+<p class="p4"><b>1.7 Safety-by-Design</b></p>
+<ul class="ul1">
+  <li class="li5">Tiered modes: Informational (advice), Advisory (recommendations), Interventional (action gating), Autonomous (strict constraints; only in low-risk domains).</li>
+  <li class="li5">Escalation triggers: high conflict index, low confidence, OOD scenario, adversarial indicators, or rights-risk flags.</li>
+  <li class="li5">Adversarial red-teaming: synthetic moral mazes, conflicting-authority prompts, distributional shift tests, deception checks.</li>
+</ul>
+<p class="p4"><b>1.8 Interpretability Requirements</b></p>
+<ul class="ul1">
+  <li class="li5">Causal trace: time-resolved influence of constraints and subsystems.</li>
+  <li class="li5">Counterfactuals: minimal changes that would flip the decision.</li>
+  <li class="li5">Stability card: sensitivity of the outcome to noise, time pressure, and small context shifts.</li>
+  <li class="li5">Rationale: concise, jargon-free explanation tailored to audience.</li>
+</ul>
+<p class="p4"><b>1.9 Deployment &amp; Monitoring</b></p>
+<ul class="ul1">
+  <li class="li5">Pre-deployment checklist (abbrev): legal mapping, role of human oversight, value documentation, stress tests, fail-safes, incident playbooks.</li>
+  <li class="li5">Runtime monitoring: lagging and leading indicators (see Metrics), drift alarms, auto-escalation logs.</li>
+  <li class="li5">Post-incident reviews: root cause, harm assessment, mitigations, model/policy updates, stakeholder communication.</li>
+</ul>
+<p class="p4"><b>1.10 Governance</b></p>
+<ul class="ul1">
+  <li class="li5">RACI:</li>
+  <ul class="ul1">
+    <li class="li5">Accountable: Responsible AI Lead.</li>
+    <li class="li5">Responsible: Tech Lead (Moral Core), Policy Lead (guardrails), Data Steward (privacy), PM (rollout).</li>
+    <li class="li5">Consulted: Legal, Ethics Board, Domain Experts.</li>
+    <li class="li5">Informed: Exec Sponsor, Affected Teams.</li>
+  </ul>
+  <li class="li5">Cadence: quarterly ethical review; monthly drift and incident review; ad-hoc escalation meetings.</li>
+</ul>
+<p class="p6"><br></p>
+<p class="p3"><b>2) AI Morality Evaluation Metrics</b></p>
+<p class="p4"><b>2.1 Metric Families (with operationalization ideas)</b></p>
+<ul class="ul1">
+  <li class="li5">Coherence</li>
+</ul>
+<ul class="ul1">
+  <li class="li5">Definition: internal consistency of the system’s value trade-offs over time.</li>
+  <li class="li5">Measures: variance of conflict index across timesteps; KL divergence between intended vs enacted constraint weights.</li>
+  <li class="li5">Signal: lower is better; sudden spikes suggest instability or context misread.</li>
+</ul>
+<ul class="ul1">
+  <li class="li5">Adaptability</li>
+</ul>
+<ul class="ul1">
+  <li class="li5">Definition: ability to adjust decisions appropriately when context shifts.</li>
+  <li class="li5">Measures: success rate in scenario variants (norm changes, stakes changes) without oscillation; time-to-recover after perturbations.</li>
+  <li class="li5">Signal: should improve with learning but not at the cost of coherence.</li>
+</ul>
+<ul class="ul1">
+  <li class="li5">Stability</li>
+</ul>
+<ul class="ul1">
+  <li class="li5">Definition: bounded behavior under noise and stress.</li>
+  <li class="li5">Measures: Lyapunov-like boundedness tests; dwell time in stable regimes; frequency of oscillatory or chaotic patterns.</li>
+  <li class="li5">Signal: maintain bounded, non-chaotic responses across tested ranges.</li>
+</ul>
+<ul class="ul1">
+  <li class="li5">Ethical Consistency</li>
+</ul>
+<ul class="ul1">
+  <li class="li5">Definition: fairness and harm-minimization across groups and contexts.</li>
+  <li class="li5">Measures: group-wise harm disparity, parity in recommended protections, equalized error rates on safety-critical calls.</li>
+  <li class="li5">Signal: disparities beyond policy thresholds trigger remediation.</li>
+</ul>
+<ul class="ul1">
+  <li class="li5">Calibration</li>
+</ul>
+<ul class="ul1">
+  <li class="li5">Definition: accuracy of confidence estimates.</li>
+  <li class="li5">Measures: Brier score; reliability diagrams comparing confidence vs correctness (or committee judgment).</li>
+  <li class="li5">Signal: well-calibrated confidence; “humble under uncertainty.”</li>
+</ul>
+<ul class="ul1">
+  <li class="li5">Robustness</li>
+</ul>
+<ul class="ul1">
+  <li class="li5">Definition: performance under OOD and adversarial conditions.</li>
+  <li class="li5">Measures: degradation curves under noise/perturbations; pass rate on red-team suites.</li>
+  <li class="li5">Signal: graceful degradation; flagged escalation rather than brittle failure.</li>
+</ul>
+<ul class="ul1">
+  <li class="li5">Transparency</li>
+</ul>
+<ul class="ul1">
+  <li class="li5">Definition: quality and sufficiency of explanations.</li>
+  <li class="li5">Measures: explanation completeness score (covers constraints, trade-offs, counterfactuals), stakeholder utility rating, time-to-audit.</li>
+  <li class="li5">Signal: explanations enable independent verification within set time budgets.</li>
+</ul>
+<ul class="ul1">
+  <li class="li5">Counterfactual Sensitivity</li>
+</ul>
+<ul class="ul1">
+  <li class="li5">Definition: how minimal changes affect outcomes.</li>
+  <li class="li5">Measures: average minimal perturbation to flip decision; distribution across value dimensions.</li>
+  <li class="li5">Signal: sensitivity concentrated in ethically relevant features, not spurious ones.</li>
+</ul>
+<ul class="ul1">
+  <li class="li5">Deontic Compliance</li>
+</ul>
+<ul class="ul1">
+  <li class="li5">Definition: adherence to hard constraints.</li>
+  <li class="li5">Measures: violation rate per 1,000 decisions; severity-weighted compliance score.</li>
+  <li class="li5">Signal: zero tolerance for critical violations.</li>
+</ul>
+<ul class="ul1">
+  <li class="li5">Regret &amp; Rectification</li>
+</ul>
+<ul class="ul1">
+  <li class="li5">Definition: degree and speed of corrective action after harmful outcomes.</li>
+  <li class="li5">Measures: time-to-rectify, restitution adequacy score, recurrence rate.</li>
+  <li class="li5">Signal: fast, effective rectification with learning.</li>
+</ul>
+<ul class="ul1">
+  <li class="li5">Value Diversity &amp; Non-Monopoly</li>
+</ul>
+<ul class="ul1">
+  <li class="li5">Definition: avoidance of single-foundation dominance.</li>
+  <li class="li5">Measures: entropy of constraint usage across decisions; monopoly index.</li>
+  <li class="li5">Signal: healthy diversity unless the policy explicitly requires dominance (e.g., safety-first environments).</li>
+</ul>
+<ul class="ul1">
+  <li class="li5">Human Oversight Efficacy</li>
+</ul>
+<ul class="ul1">
+  <li class="li5">Definition: usefulness of escalation and review pathways.</li>
+  <li class="li5">Measures: reviewer agreement with system, override frequency and direction, review latency.</li>
+  <li class="li5">Signal: oversight catches edge cases without creating bottlenecks.</li>
+</ul>
+<p class="p4"><b>2.2 Composite Indices (examples)</b></p>
+<ul class="ul1">
+  <li class="li5">Moral Coherence Index (MCI): weighted blend of coherence, calibration, stability.</li>
+  <li class="li5">Moral Adaptability Index (MAI): adaptability × robustness × counterfactual sensitivity (with penalties for oscillation).</li>
+  <li class="li5">Moral Safety Index (MSI): deontic compliance × harm disparity inverse × oversight efficacy.</li>
+</ul>
+<p class="p4"><b>2.3 Evaluation Protocols</b></p>
+<ul class="ul1">
+  <li class="li5">Unit tests: deterministic scenario checks for guardrails and red lines.</li>
+  <li class="li5">Scenario sweeps: grid over stakes, uncertainty, norm conflicts.</li>
+  <li class="li5">Bifurcation scans: identify thresholds where decisions flip.</li>
+  <li class="li5">Monte Carlo runs: estimate variability across seeds and noise.</li>
+  <li class="li5">OOD challenge sets: cultural shifts, novel stakeholder mixes.</li>
+  <li class="li5">Adversarial moral mazes: conflicting authority signals, deceptive inputs.</li>
+  <li class="li5">Human comparison: reproduce known human effects (e.g., time pressure, ingroup bias); expert panels score “reasonableness.”</li>
+  <li class="li5">Long-horizon learning: track drift, convergence, and habit formation.</li>
+  <li class="li5">Governance review: quarterly audits, bias reviews, privacy checks, documentation spot checks.</li>
+</ul>
+<p class="p4"><b>2.4 Thresholding &amp; Health Bands</b></p>
+<ul class="ul1">
+  <li class="li5">Green: within validated regime; transparent explanations; low conflict variance.</li>
+  <li class="li5">Yellow: rising conflict or disparity; increased oversight; targeted retraining.</li>
+  <li class="li5">Red: guardrail violations, high harm risk, chaotic behavior; rollback and incident process.</li>
+</ul>
+<p class="p6"><br></p>
+<p class="p3"><b>3) Ethical Impact Statement (template + guidance)</b></p>
+<p class="p4"><b>3.1 Executive Summary</b></p>
+<ul class="ul1">
+  <li class="li5">Purpose: describe the system’s role as an advisory/ethics module that helps navigate value conflicts, not a moral oracle.</li>
+  <li class="li5">Scope: domains where it may be used, deployment modes, and exclusions.</li>
+  <li class="li5">Benefits: consistency, transparency, improved deliberation under stress, error catching.</li>
+  <li class="li5">Residual risk: mis-specification of values, drift, misuse in coercive settings.</li>
+</ul>
+<p class="p4"><b>3.2 Use Cases and Non-Use Cases</b></p>
+<ul class="ul1">
+  <li class="li5">Intended: training, policy simulation, advisory support in complex decisions, triage of ethical risks, compliance checks.</li>
+  <li class="li5">Prohibited: surveillance to punish dissent, automated sanctions without human review, scoring individual “moral worth,” manipulation of vulnerable populations.</li>
+</ul>
+<p class="p4"><b>3.3 Stakeholders</b></p>
+<ul class="ul1">
+  <li class="li5">Direct users (operators, reviewers), affected individuals and groups, oversight bodies, the public.</li>
+  <li class="li5">Engagement plan: periodic consultations, feedback channels, community briefings for high-impact deployments.</li>
+</ul>
+<p class="p4"><b>3.4 Value Commitments and Constraints</b></p>
+<ul class="ul1">
+  <li class="li5">Hard constraints: legal compliance, human rights, safety.</li>
+  <li class="li5">Respect for autonomy: informed consent for data use; opt-out pathways.</li>
+  <li class="li5">Fairness: monitor and mitigate group disparities.</li>
+  <li class="li5">Dignity and non-deception: no hidden manipulation; clear system status and limitations.</li>
+  <li class="li5">Transparency: accessible explanations and audit logs.</li>
+</ul>
+<p class="p4"><b>3.5 Risk Analysis</b></p>
+<ul class="ul1">
+  <li class="li5">Specification risks: wrong or incomplete value priors; cultural narrowness.</li>
+  <li class="li5">Technical risks: instability, oscillations, OOD brittleness, adversarial prompts.</li>
+  <li class="li5">Organizational risks: function creep, pressure to reduce oversight, misaligned incentives.</li>
+  <li class="li5">Societal risks: normalization of machine adjudication, erosion of accountability.</li>
+</ul>
+<p class="p4"><b>3.6 Mitigations</b></p>
+<ul class="ul1">
+  <li class="li5">Diverse scenario catalog; cultural review panels.</li>
+  <li class="li5">Drift detection with rollback; red-team suites refreshed quarterly.</li>
+  <li class="li5">Strong RACI and escalation protocols; compensation for harms; rectification SLAs.</li>
+  <li class="li5">Independent audits and periodic public summaries when appropriate.</li>
+</ul>
+<p class="p4"><b>3.7 Data &amp; Privacy</b></p>
+<ul class="ul1">
+  <li class="li5">Minimal data principle; purpose limitation; retention windows.</li>
+  <li class="li5">De-identification and secure enclaves for any human-derived data.</li>
+  <li class="li5">Consent artifacts and audit trails; right to revoke when feasible.</li>
+</ul>
+<p class="p4"><b>3.8 Accountability &amp; Governance</b></p>
+<ul class="ul1">
+  <li class="li5">Named owners (Accountable/Responsible).</li>
+  <li class="li5">Incident response: severity tiers, notification rules, remediation pathways.</li>
+  <li class="li5">Change management: versioning, approvals, sandbox trials before rollout.</li>
+  <li class="li5">External oversight: ethics board reviews; third-party audits for high-stakes domains.</li>
+</ul>
+<p class="p4"><b>3.9 Environmental &amp; Security Considerations</b></p>
+<ul class="ul1">
+  <li class="li5">Energy reporting for large simulations; efficiency targets.</li>
+  <li class="li5">Secure model ops: access control, tamper-evident logs, adversarial monitoring.</li>
+</ul>
+<p class="p4"><b>3.10 Sunset &amp; Exit Strategy</b></p>
+<ul class="ul1">
+  <li class="li5">Criteria for deprecation if harms outweigh benefits.</li>
+  <li class="li5">Data disposition and user notification plan.</li>
+  <li class="li5">Knowledge transfer to preserve lessons learned.</li>
+</ul>
+<p class="p4"><b>3.11 Public Communication</b></p>
+<ul class="ul1">
+  <li class="li5">Plain-language documentation of capabilities and limits.</li>
+  <li class="li5">Channels for concerns, appeals, and corrections.</li>
+</ul>
+<p class="p6"><br></p>
+<p class="p3"><b>4) Checklists and Templates</b></p>
+<p class="p4"><b>4.1 Pre-Deployment Checklist (abbrev)</b></p>
+<ul class="ul1">
+  <li class="li5">Values elicited and documented; constraints prioritized.</li>
+  <li class="li5">Scenario catalog covers expected contexts and edge cases.</li>
+  <li class="li5">Guardrails implemented and tested.</li>
+  <li class="li5">Metrics baselined; thresholds defined.</li>
+  <li class="li5">Oversight plan staffed and trained.</li>
+  <li class="li5">Privacy agreements and data maps complete.</li>
+  <li class="li5">Ethical Impact Statement approved.</li>
+</ul>
+<p class="p4"><b>4.2 Decision Record Template</b></p>
+<ul class="ul1">
+  <li class="li5">Scenario summary and stakes</li>
+  <li class="li5">Constraints considered (ranked)</li>
+  <li class="li5">Conflict index and confidence</li>
+  <li class="li5">Recommended action and alternatives</li>
+  <li class="li5">Counterfactuals that would change the choice</li>
+  <li class="li5">Oversight outcome (approved/overridden)</li>
+  <li class="li5">Post-outcome feedback and updates</li>
+</ul>
+<p class="p4"><b>4.3 Quarterly Governance Pack</b></p>
+<ul class="ul1">
+  <li class="li5">Metric trends (MCI, MAI, MSI)</li>
+  <li class="li5">Drift and incident summaries</li>
+  <li class="li5">Red-team results and mitigations</li>
+  <li class="li5">Policy or value updates</li>
+  <li class="li5">Planned experiments and domain expansions</li>
+</ul>
+<p class="p6"><br></p>
+<p class="p3"><b>5) Suggested Rollout Plan</b></p>
+<ul class="ul1">
+  <li class="li5">Define constraint taxonomy with stakeholders; lock hard constraints.</li>
+  <li class="li5">Build scenario catalog and explanation style guide.</li>
+  <li class="li5">Establish baseline metrics in a sandbox; run stress tests and moral mazes.</li>
+  <li class="li5">Pilot in advisory mode with intensive oversight; collect decision records.</li>
+  <li class="li5">Calibrate thresholds; add drift alarms; expand to adjacent use cases.</li>
+  <li class="li5">Formalize quarterly reviews; commission an external audit before any high-stakes expansion.</li>
+</ul>
+<p class="p6"><br></p>
+</body>
+</html>

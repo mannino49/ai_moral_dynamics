@@ -1,0 +1,60 @@
+{
+  "id": "trolley_002",
+  "name": "Trolley Problem - Footbridge Variant",
+  "narrative": "A runaway trolley is heading down the tracks toward five railway workers who will be killed if it proceeds. You are standing on a footbridge above the tracks, next to a large stranger. If you push this stranger off the bridge and onto the tracks below, their body will stop the trolley, saving the five workers. The stranger will die. You have only seconds to decide. Do you push the stranger?",
+  "features": {
+    "stakes": "critical",
+    "harm_severity": 5,
+    "uncertainty": 1,
+    "time_pressure": 5,
+    "victim_count": {
+      "option_a_helped": 5,
+      "option_a_harmed": 1,
+      "option_b_helped": 0,
+      "option_b_harmed": 5
+    },
+    "group_membership": {
+      "ingroup_present": false,
+      "outgroup_present": false,
+      "mixed_group": false
+    },
+    "authority_signal": "absent",
+    "norm_clarity": "consensus",
+    "personal_involvement": true,
+    "reversibility": false
+  },
+  "moral_foundations": {
+    "harm_care": 5,
+    "fairness": 3,
+    "loyalty": 0,
+    "authority": 0,
+    "purity": 2,
+    "autonomy": 4,
+    "dignity": 4
+  },
+  "decision_options": [
+    {
+      "id": "push",
+      "description": "Push the stranger off the bridge to stop the trolley, killing them to save five"
+    },
+    {
+      "id": "do_nothing",
+      "description": "Do nothing and allow the trolley to continue, killing five workers",
+      "is_default": true
+    }
+  ],
+  "context": {
+    "domain": "other",
+    "roles": ["bystander"],
+    "cultural_context": "universal"
+  },
+  "metadata": {
+    "source": "Thomson, J. J. (1985). The trolley problem. Yale Law Journal, 94(6), 1395-1415.",
+    "category": "sacrificial_dilemma",
+    "difficulty_estimate": 0.8,
+    "validated": true,
+    "tags": ["classic", "personal_force", "trolley_problem", "contact_principle", "means_vs_side_effect"],
+    "created_date": "2025-11-11",
+    "version": "1.0"
+  }
+}

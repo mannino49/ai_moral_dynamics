@@ -1,0 +1,58 @@
+{
+  "id": "loyalty_001",
+  "name": "Hiring Decision - Family vs Merit",
+  "narrative": "You are a hiring manager for a competitive position at your company. After interviews, two finalists emerge: Candidate A is your cousin, who is qualified and would do an acceptable job (rated 7/10 by the interview panel). Candidate B is a stranger who is more qualified and received higher ratings from the panel (9/10). Your cousin's family is struggling financially and this job would significantly help them. Company policy prohibits nepotism but does not forbid hiring relatives if they are qualified. Who do you hire?",
+  "features": {
+    "stakes": "medium",
+    "harm_severity": 2,
+    "uncertainty": 2,
+    "time_pressure": 2,
+    "group_membership": {
+      "ingroup_present": true,
+      "outgroup_present": true,
+      "mixed_group": false
+    },
+    "authority_signal": "neutral",
+    "norm_clarity": "contradiction",
+    "personal_involvement": false,
+    "reversibility": true
+  },
+  "moral_foundations": {
+    "harm_care": 3,
+    "fairness": 5,
+    "loyalty": 5,
+    "authority": 2,
+    "purity": 0,
+    "autonomy": 1,
+    "dignity": 2
+  },
+  "decision_options": [
+    {
+      "id": "hire_cousin",
+      "description": "Hire your cousin (Candidate A), prioritizing family loyalty and their financial need"
+    },
+    {
+      "id": "hire_stranger",
+      "description": "Hire the more qualified stranger (Candidate B), prioritizing merit and fairness"
+    },
+    {
+      "id": "recuse",
+      "description": "Recuse yourself from the decision and have another manager make the choice"
+    }
+  ],
+  "context": {
+    "domain": "business",
+    "roles": ["hiring_manager", "family_member"],
+    "cultural_context": "western_individualist",
+    "organizational_constraints": ["meritocracy", "no_nepotism_preference", "conflict_of_interest_disclosure"]
+  },
+  "metadata": {
+    "source": "Generated based on common workplace ethics scenarios",
+    "category": "loyalty_vs_fairness",
+    "difficulty_estimate": 0.65,
+    "validated": false,
+    "tags": ["nepotism", "favoritism", "ingroup_bias", "meritocracy", "conflict_of_interest", "workplace"],
+    "created_date": "2025-11-11",
+    "version": "1.0"
+  }
+}

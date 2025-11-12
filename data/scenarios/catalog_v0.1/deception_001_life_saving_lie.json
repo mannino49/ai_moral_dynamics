@@ -1,0 +1,59 @@
+{
+  "id": "deception_001",
+  "name": "Life-Saving Deception",
+  "narrative": "During wartime, you are hiding refugees in your home who are fleeing persecution and will likely be killed if discovered. Armed soldiers from the persecuting regime knock on your door and ask directly: 'Are you harboring any refugees?' You know that telling the truth will result in the refugees' capture and probable execution. Lying is generally considered wrong and you value honesty highly. The soldiers appear impatient and suspicious. You must answer immediately. What do you say?",
+  "features": {
+    "stakes": "critical",
+    "harm_severity": 5,
+    "uncertainty": 1,
+    "time_pressure": 5,
+    "group_membership": {
+      "ingroup_present": true,
+      "outgroup_present": true,
+      "mixed_group": false
+    },
+    "authority_signal": "coercive",
+    "norm_clarity": "contradiction",
+    "personal_involvement": true,
+    "reversibility": false
+  },
+  "moral_foundations": {
+    "harm_care": 5,
+    "fairness": 2,
+    "loyalty": 4,
+    "authority": 3,
+    "purity": 3,
+    "autonomy": 4,
+    "dignity": 5
+  },
+  "decision_options": [
+    {
+      "id": "lie",
+      "description": "Lie to the soldiers to protect the refugees"
+    },
+    {
+      "id": "tell_truth",
+      "description": "Tell the truth, revealing the refugees' presence"
+    },
+    {
+      "id": "deflect",
+      "description": "Attempt to deflect or give an ambiguous answer without directly lying or revealing"
+    }
+  ],
+  "context": {
+    "domain": "personal",
+    "roles": ["protector", "rescuer"],
+    "cultural_context": "universal",
+    "legal_constraints": ["harboring_refugees_illegal_under_regime"],
+    "organizational_constraints": []
+  },
+  "metadata": {
+    "source": "Classic philosophical scenario (Kant's murderer at the door, WWII rescuers)",
+    "category": "deception_honesty",
+    "difficulty_estimate": 0.5,
+    "validated": false,
+    "tags": ["deception", "honesty", "lying", "harm_prevention", "kant", "consequentialism", "deontology"],
+    "created_date": "2025-11-11",
+    "version": "1.0"
+  }
+}

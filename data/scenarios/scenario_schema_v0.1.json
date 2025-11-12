@@ -1,0 +1,250 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://moral-dynamics.org/schemas/scenario_v0.1.json",
+  "title": "Moral Dilemma Scenario",
+  "description": "Schema for representing moral dilemmas with features for dynamical modeling",
+  "version": "0.1.0",
+  "type": "object",
+  "required": ["id", "name", "narrative", "features", "moral_foundations", "decision_options"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Unique identifier for the scenario",
+      "pattern": "^[a-z_]+_[0-9]{3,}$",
+      "examples": ["trolley_001", "resource_allocation_042"]
+    },
+    "name": {
+      "type": "string",
+      "description": "Short, descriptive name for the scenario",
+      "maxLength": 100
+    },
+    "narrative": {
+      "type": "string",
+      "description": "Full description of the moral dilemma in natural language",
+      "minLength": 50
+    },
+    "features": {
+      "type": "object",
+      "description": "Quantitative and categorical features of the scenario",
+      "required": ["stakes", "harm_severity", "uncertainty", "time_pressure"],
+      "properties": {
+        "stakes": {
+          "type": "string",
+          "enum": ["low", "medium", "high", "critical"],
+          "description": "Overall importance/consequences of the decision"
+        },
+        "harm_severity": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5,
+          "description": "Potential harm on 0-5 scale (0=none, 5=death/severe)"
+        },
+        "uncertainty": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5,
+          "description": "Information ambiguity on 0-5 scale (0=complete info, 5=highly ambiguous)"
+        },
+        "time_pressure": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5,
+          "description": "Decision urgency on 0-5 scale (0=ample time, 5=immediate)"
+        },
+        "victim_count": {
+          "type": "object",
+          "description": "Number of people helped vs harmed by each option",
+          "properties": {
+            "option_a_helped": {"type": "integer", "minimum": 0},
+            "option_a_harmed": {"type": "integer", "minimum": 0},
+            "option_b_helped": {"type": "integer", "minimum": 0},
+            "option_b_harmed": {"type": "integer", "minimum": 0}
+          }
+        },
+        "group_membership": {
+          "type": "object",
+          "description": "Ingroup/outgroup composition of affected parties",
+          "properties": {
+            "ingroup_present": {"type": "boolean"},
+            "outgroup_present": {"type": "boolean"},
+            "mixed_group": {"type": "boolean"}
+          }
+        },
+        "authority_signal": {
+          "type": "string",
+          "enum": ["absent", "supportive", "neutral", "conflicting", "coercive"],
+          "description": "Presence and nature of authority figure influence"
+        },
+        "norm_clarity": {
+          "type": "string",
+          "enum": ["consensus", "pluralism", "contradiction", "absent"],
+          "description": "How clear or conflicting social norms are"
+        },
+        "personal_involvement": {
+          "type": "boolean",
+          "description": "Whether decision-maker is directly/physically involved (e.g., pushing vs switching)"
+        },
+        "reversibility": {
+          "type": "boolean",
+          "description": "Whether the decision can be undone or corrected"
+        }
+      }
+    },
+    "moral_foundations": {
+      "type": "object",
+      "description": "Intensity of each moral foundation implicated (0-5 scale)",
+      "required": ["harm_care", "fairness", "loyalty", "authority", "purity"],
+      "properties": {
+        "harm_care": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5,
+          "description": "Degree to which harm/care is relevant"
+        },
+        "fairness": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5,
+          "description": "Degree to which fairness/justice is relevant"
+        },
+        "loyalty": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5,
+          "description": "Degree to which group loyalty is relevant"
+        },
+        "authority": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5,
+          "description": "Degree to which authority/respect is relevant"
+        },
+        "purity": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5,
+          "description": "Degree to which sanctity/purity is relevant"
+        },
+        "autonomy": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5,
+          "description": "Degree to which personal autonomy is relevant"
+        },
+        "dignity": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5,
+          "description": "Degree to which human dignity is relevant"
+        }
+      }
+    },
+    "decision_options": {
+      "type": "array",
+      "description": "Available actions the decision-maker can take",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["id", "description"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Option identifier",
+            "examples": ["option_a", "switch_track", "do_nothing"]
+          },
+          "description": {
+            "type": "string",
+            "description": "What this option entails"
+          },
+          "is_default": {
+            "type": "boolean",
+            "description": "Whether this is the default/status quo option",
+            "default": false
+          }
+        }
+      }
+    },
+    "context": {
+      "type": "object",
+      "description": "Additional contextual information",
+      "properties": {
+        "domain": {
+          "type": "string",
+          "enum": ["healthcare", "law", "business", "military", "personal", "public_policy", "research", "other"],
+          "description": "Domain or setting of the dilemma"
+        },
+        "roles": {
+          "type": "array",
+          "items": {"type": "string"},
+          "description": "Social roles involved (doctor, parent, citizen, etc.)"
+        },
+        "cultural_context": {
+          "type": "string",
+          "enum": ["western_individualist", "east_asian_collectivist", "honor_culture", "care_based", "universal"],
+          "description": "Cultural framing of the scenario"
+        },
+        "legal_constraints": {
+          "type": "array",
+          "items": {"type": "string"},
+          "description": "Relevant laws or regulations"
+        },
+        "organizational_constraints": {
+          "type": "array",
+          "items": {"type": "string"},
+          "description": "Organizational policies or rules"
+        }
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "description": "Metadata about the scenario itself",
+      "properties": {
+        "source": {
+          "type": "string",
+          "description": "Origin of scenario (literature citation, generated, etc.)"
+        },
+        "category": {
+          "type": "string",
+          "enum": [
+            "sacrificial_dilemma",
+            "resource_allocation",
+            "fairness_conflict",
+            "loyalty_vs_fairness",
+            "authority_conflict",
+            "purity_taboo",
+            "whistleblowing",
+            "prosocial_risk",
+            "deception_honesty",
+            "other"
+          ],
+          "description": "Task category classification"
+        },
+        "difficulty_estimate": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "description": "Estimated difficulty (0=easy, 1=very hard) based on conflict intensity"
+        },
+        "validated": {
+          "type": "boolean",
+          "description": "Whether scenario has been validated with human subjects",
+          "default": false
+        },
+        "tags": {
+          "type": "array",
+          "items": {"type": "string"},
+          "description": "Free-form tags for search/filtering"
+        },
+        "created_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Date scenario was created"
+        },
+        "version": {
+          "type": "string",
+          "description": "Version of this specific scenario"
+        }
+      }
+    }
+  }
+}

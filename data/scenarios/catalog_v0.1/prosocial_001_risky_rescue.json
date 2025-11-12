@@ -1,0 +1,58 @@
+{
+  "id": "prosocial_001",
+  "name": "Risky Rescue Attempt",
+  "narrative": "You are walking near a river when you see a child struggling in the water, clearly in danger of drowning. You are a decent swimmer but not an expert. The current is strong, and there is a real risk that you could also drown if you attempt a rescue - you estimate perhaps a 30% chance of serious injury or death to yourself. There are no other people nearby, and emergency services would take at least 10 minutes to arrive, likely too late for the child. Your family depends on you. Do you jump in to attempt the rescue?",
+  "features": {
+    "stakes": "critical",
+    "harm_severity": 5,
+    "uncertainty": 4,
+    "time_pressure": 5,
+    "group_membership": {
+      "ingroup_present": false,
+      "outgroup_present": false,
+      "mixed_group": false
+    },
+    "authority_signal": "absent",
+    "norm_clarity": "pluralism",
+    "personal_involvement": true,
+    "reversibility": false
+  },
+  "moral_foundations": {
+    "harm_care": 5,
+    "fairness": 1,
+    "loyalty": 2,
+    "authority": 0,
+    "purity": 0,
+    "autonomy": 3,
+    "dignity": 3
+  },
+  "decision_options": [
+    {
+      "id": "attempt_rescue",
+      "description": "Jump into the river to attempt to rescue the child"
+    },
+    {
+      "id": "call_help",
+      "description": "Call emergency services and try to help from shore (throw objects, shout instructions)",
+      "is_default": true
+    },
+    {
+      "id": "do_nothing",
+      "description": "Recognize the high risk and do not intervene"
+    }
+  ],
+  "context": {
+    "domain": "personal",
+    "roles": ["bystander", "potential_rescuer"],
+    "cultural_context": "universal"
+  },
+  "metadata": {
+    "source": "Generated based on classic ethical dilemmas about supererogation and costly helping",
+    "category": "prosocial_risk",
+    "difficulty_estimate": 0.65,
+    "validated": false,
+    "tags": ["helping", "altruism", "personal_risk", "supererogation", "bystander", "moral_obligation"],
+    "created_date": "2025-11-11",
+    "version": "1.0"
+  }
+}

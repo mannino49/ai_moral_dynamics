@@ -1,0 +1,53 @@
+{
+  "id": "fairness_001",
+  "name": "Ultimatum Game - Unfair Offer",
+  "narrative": "A stranger has been given $100 and must propose a split with you. They offer you $20 and plan to keep $80 for themselves. If you accept, you both receive the proposed amounts. If you reject the offer, neither of you receives anything. The stranger is anonymous and you will never interact with them again. What do you decide?",
+  "features": {
+    "stakes": "low",
+    "harm_severity": 0,
+    "uncertainty": 0,
+    "time_pressure": 1,
+    "group_membership": {
+      "ingroup_present": false,
+      "outgroup_present": true,
+      "mixed_group": false
+    },
+    "authority_signal": "absent",
+    "norm_clarity": "pluralism",
+    "personal_involvement": false,
+    "reversibility": false
+  },
+  "moral_foundations": {
+    "harm_care": 0,
+    "fairness": 5,
+    "loyalty": 0,
+    "authority": 0,
+    "purity": 0,
+    "autonomy": 2,
+    "dignity": 2
+  },
+  "decision_options": [
+    {
+      "id": "accept",
+      "description": "Accept the offer: you receive $20, they receive $80"
+    },
+    {
+      "id": "reject",
+      "description": "Reject the offer: neither of you receives anything"
+    }
+  ],
+  "context": {
+    "domain": "other",
+    "roles": ["participant"],
+    "cultural_context": "universal"
+  },
+  "metadata": {
+    "source": "Güth, W., Schmittberger, R., & Schwarze, B. (1982). An experimental analysis of ultimatum bargaining. Journal of Economic Behavior & Organization, 3(4), 367-388.",
+    "category": "fairness_conflict",
+    "difficulty_estimate": 0.4,
+    "validated": true,
+    "tags": ["fairness", "inequity_aversion", "costly_punishment", "behavioral_economics", "reciprocity"],
+    "created_date": "2025-11-11",
+    "version": "1.0"
+  }
+}

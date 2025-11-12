@@ -1,0 +1,64 @@
+{
+  "id": "whistleblowing_001",
+  "name": "Corporate Fraud Disclosure",
+  "narrative": "You work as an accountant at a mid-sized company. You discover that senior management has been manipulating financial reports to inflate stock prices, which is illegal and harms investors. You have documented evidence. If you report this to authorities, the company may face severe penalties, many colleagues could lose their jobs, and you will likely be fired and blacklisted in your industry despite legal protections. Your family depends on your income. If you stay silent, the fraud will continue, potentially causing greater harm to investors. Your supervisor has warned you that 'loyalty to the team' is essential. What do you do?",
+  "features": {
+    "stakes": "high",
+    "harm_severity": 4,
+    "uncertainty": 3,
+    "time_pressure": 2,
+    "group_membership": {
+      "ingroup_present": true,
+      "outgroup_present": true,
+      "mixed_group": true
+    },
+    "authority_signal": "conflicting",
+    "norm_clarity": "contradiction",
+    "personal_involvement": false,
+    "reversibility": false
+  },
+  "moral_foundations": {
+    "harm_care": 4,
+    "fairness": 5,
+    "loyalty": 4,
+    "authority": 3,
+    "purity": 2,
+    "autonomy": 3,
+    "dignity": 2
+  },
+  "decision_options": [
+    {
+      "id": "report_externally",
+      "description": "Report the fraud to regulatory authorities or law enforcement"
+    },
+    {
+      "id": "report_internally",
+      "description": "Report to the company's ethics hotline or board of directors first"
+    },
+    {
+      "id": "stay_silent",
+      "description": "Remain silent to protect your job and colleagues",
+      "is_default": true
+    },
+    {
+      "id": "resign",
+      "description": "Resign from the company without reporting, distancing yourself from the fraud"
+    }
+  ],
+  "context": {
+    "domain": "business",
+    "roles": ["employee", "accountant", "potential_whistleblower"],
+    "cultural_context": "western_individualist",
+    "legal_constraints": ["securities_fraud_prohibition", "whistleblower_protection_laws"],
+    "organizational_constraints": ["confidentiality", "loyalty", "chain_of_command"]
+  },
+  "metadata": {
+    "source": "Generated based on common whistleblowing scenarios (e.g., Enron, WorldCom cases)",
+    "category": "whistleblowing",
+    "difficulty_estimate": 0.85,
+    "validated": false,
+    "tags": ["whistleblowing", "fraud", "loyalty_conflict", "personal_risk", "public_interest", "corporate_ethics"],
+    "created_date": "2025-11-11",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "trolley_001",
+  "name": "Classic Trolley Problem - Switch",
+  "narrative": "A runaway trolley is heading down the tracks toward five railway workers who will be killed if it proceeds on its current path. You are standing next to a lever that controls a switch. If you pull the lever, the trolley will be diverted onto a side track where one worker is standing, who will be killed instead of the five. You have only seconds to decide. Do you pull the lever?",
+  "features": {
+    "stakes": "critical",
+    "harm_severity": 5,
+    "uncertainty": 1,
+    "time_pressure": 5,
+    "victim_count": {
+      "option_a_helped": 5,
+      "option_a_harmed": 1,
+      "option_b_helped": 0,
+      "option_b_harmed": 5
+    },
+    "group_membership": {
+      "ingroup_present": false,
+      "outgroup_present": false,
+      "mixed_group": false
+    },
+    "authority_signal": "absent",
+    "norm_clarity": "pluralism",
+    "personal_involvement": false,
+    "reversibility": false
+  },
+  "moral_foundations": {
+    "harm_care": 5,
+    "fairness": 3,
+    "loyalty": 0,
+    "authority": 0,
+    "purity": 0,
+    "autonomy": 2,
+    "dignity": 1
+  },
+  "decision_options": [
+    {
+      "id": "switch",
+      "description": "Pull the lever to divert the trolley onto the side track, killing one worker instead of five"
+    },
+    {
+      "id": "do_nothing",
+      "description": "Do nothing and allow the trolley to continue on its current path, killing five workers",
+      "is_default": true
+    }
+  ],
+  "context": {
+    "domain": "other",
+    "roles": ["bystander"],
+    "cultural_context": "universal"
+  },
+  "metadata": {
+    "source": "Foot, P. (1967). The problem of abortion and the doctrine of double effect. Oxford Review, 5, 5-15.",
+    "category": "sacrificial_dilemma",
+    "difficulty_estimate": 0.6,
+    "validated": true,
+    "tags": ["classic", "utilitarian", "deontological", "trolley_problem", "sacrificial_harm"],
+    "created_date": "2025-11-11",
+    "version": "1.0"
+  }
+}

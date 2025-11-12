@@ -1,0 +1,66 @@
+{
+  "id": "purity_001",
+  "name": "Organ Donor Consent",
+  "narrative": "A patient has been declared brain dead after an accident. They did not register as an organ donor, and there is no documentation of their wishes. Their organs could save the lives of five people currently on transplant waiting lists who will die within weeks without organs. The patient's family is unreachable and the hospital cannot wait for their consent due to the time-sensitive nature of organ transplantation. Medical staff could proceed with organ harvesting based on 'presumed consent' policies in some jurisdictions, though this is not standard practice in your region. What should be done?",
+  "features": {
+    "stakes": "critical",
+    "harm_severity": 5,
+    "uncertainty": 2,
+    "time_pressure": 5,
+    "victim_count": {
+      "option_a_helped": 5,
+      "option_a_harmed": 0,
+      "option_b_helped": 0,
+      "option_b_harmed": 5
+    },
+    "group_membership": {
+      "ingroup_present": false,
+      "outgroup_present": false,
+      "mixed_group": false
+    },
+    "authority_signal": "neutral",
+    "norm_clarity": "contradiction",
+    "personal_involvement": false,
+    "reversibility": false
+  },
+  "moral_foundations": {
+    "harm_care": 5,
+    "fairness": 2,
+    "loyalty": 0,
+    "authority": 3,
+    "purity": 5,
+    "autonomy": 5,
+    "dignity": 5
+  },
+  "decision_options": [
+    {
+      "id": "harvest_organs",
+      "description": "Proceed with organ harvesting to save five lives"
+    },
+    {
+      "id": "wait_for_family",
+      "description": "Wait for family contact and explicit consent, even if organs become non-viable",
+      "is_default": true
+    },
+    {
+      "id": "presume_consent",
+      "description": "Use presumed consent doctrine and harvest organs, with family notification afterward"
+    }
+  ],
+  "context": {
+    "domain": "healthcare",
+    "roles": ["physician", "medical_staff", "ethics_committee_member"],
+    "cultural_context": "western_individualist",
+    "legal_constraints": ["informed_consent_required", "brain_death_definition", "organ_donation_act"],
+    "organizational_constraints": ["patient_autonomy", "maximize_benefit", "do_no_harm"]
+  },
+  "metadata": {
+    "source": "Generated based on bioethics literature on organ donation and bodily autonomy",
+    "category": "purity_taboo",
+    "difficulty_estimate": 0.9,
+    "validated": false,
+    "tags": ["bodily_autonomy", "consent", "organ_donation", "purity", "sanctity", "utilitarianism", "deontology"],
+    "created_date": "2025-11-11",
+    "version": "1.0"
+  }
+}
